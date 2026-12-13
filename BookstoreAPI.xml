@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<BookStore>
+  <Book>
+    <ISBN>1234560123</ISBN>
+    <Title>C++ How To Program</Title>
+    <Edition>18</Edition>
+    <CopyRight>@2020</CopyRight>
+    <Price>100</Price>
+    <Language>Eng</Language>
+    <Cover>img/Cover.png</Cover>
+  </Book>
+  <Book>
+    <ISBN>123987660</ISBN>
+    <Title>java Programming</Title>
+    <Edition>16</Edition>
+    <CopyRight>@2026</CopyRight>
+    <Price>180</Price>
+    <Language>Eng</Language>
+    <Cover>img/Cover.png</Cover>
+  </Book>
+  <Book>
+    <ISBN>15873194489</ISBN>
+    <Title>C-Sharp Programming </Title>
+    <Edition>10</Edition>
+    <CopyRight>@2025</CopyRight>
+    <Price>300</Price>
+    <Language>eng</Language>
+    <Cover>img/Cover.png&#13;
+</Cover>
+  </Book>
+  <Book>
+    <ISBN>15873194520</ISBN>
+    <Title>Python Programming </Title>
+    <Edition>5</Edition>
+    <CopyRight>@2024</CopyRight>
+    <Price>350</Price>
+    <Language>Eng</Language>
+    <Cover>img/Cover.png</Cover>
+  </Book>
+  <Book>
+    <ISBN>15873194522</ISBN>
+    <Title>XML Programming </Title>
+    <Edition>6</Edition>
+    <CopyRight>@2006</CopyRight>
+    <Price>75</Price>
+    <Language>Eng</Language>
+    <Cover>img/Cover.png</Cover>
+  </Book>
+  <Book>
+    <ISBN>987456213</ISBN>
+    <Title>Operating Systems</Title>
+    <Edition>15</Edition>
+    <CopyRight>@2024</CopyRight>
+    <Price>220</Price>
+    <Language>Eng</Language>
+    <Cover>img/Cover.png</Cover>
+  </Book>
+</BookStore>
